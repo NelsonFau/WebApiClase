@@ -1,0 +1,33 @@
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\bin\Debug\net8.0\appsettings.json
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\bin\Debug\net8.0\WebApi Clase.exe
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\bin\Debug\net8.0\WebApi Clase.deps.json
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\bin\Debug\net8.0\WebApi Clase.runtimeconfig.json
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\bin\Debug\net8.0\WebApi Clase.dll
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\bin\Debug\net8.0\WebApi Clase.pdb
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\WebApi Clase.csproj.AssemblyReference.cache
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\WebApi Clase.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\WebApi Clase.AssemblyInfoInputs.cache
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\WebApi Clase.AssemblyInfo.cs
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\WebApi Clase.csproj.CoreCompileInputs.cache
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\WebApi Clase.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\WebApi Clase.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\WebApi Clase.sourcelink.json
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\staticwebassets\msbuild.WebApi Clase.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\staticwebassets\msbuild.build.WebApi Clase.props
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.WebApi Clase.props
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.WebApi Clase.props
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\scopedcss\bundle\WebApi Clase.styles.css
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\WebApi C.3D021F67.Up2Date
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\WebApi Clase.dll
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\refint\WebApi Clase.dll
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\WebApi Clase.pdb
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\WebApi Clase.genruntimeconfig.cache
+C:\Users\Equipo\source\repos\WebApi Clase\WebApi Clase\obj\Debug\net8.0\ref\WebApi Clase.dll

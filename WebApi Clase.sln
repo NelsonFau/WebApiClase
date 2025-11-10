@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35208.52
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApi Clase", "WebApi Clase\WebApi Clase.csproj", "{D23D9D37-292F-441E-B047-80961C9DA771}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D23D9D37-292F-441E-B047-80961C9DA771}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D23D9D37-292F-441E-B047-80961C9DA771}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D23D9D37-292F-441E-B047-80961C9DA771}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D23D9D37-292F-441E-B047-80961C9DA771}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ADB642F9-D7C7-4CC4-96A3-D6E7EE74A53B}
+	EndGlobalSection
+EndGlobal

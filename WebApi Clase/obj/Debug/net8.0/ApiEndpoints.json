@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "WebApi_Clase.Controllers.NelsonController",
+    "Method": "NelsonPosta",
+    "RelativePath": "api/Nelson",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
